@@ -10,7 +10,7 @@ Smart Skincare is an interactive recommendation tool that helps users find skinc
 Interactive Data Analysis & Recommendation Tool
 
 ## Team Members
-- DH Lee
+- Dae Hyun Lee
 - Emily Tran
 - Jungmoon Ha
 - Wonjoon Hwang
